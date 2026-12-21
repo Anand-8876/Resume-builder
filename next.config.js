@@ -1,10 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Static export: the site is plain HTML/JS and runs on any free static host.
   output: 'export',
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
   images: { unoptimized: true },
-};
+  turbopack: { root: __dirname },
+}
 
-module.exports = nextConfig;
+module.exports = nextConfig

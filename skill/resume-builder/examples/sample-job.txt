@@ -1,0 +1,17 @@
+Senior Full-Stack Engineer — Example Corp (Bengaluru, hybrid)
+
+We're looking for a senior engineer to build features end to end across our React/TypeScript front end and Node.js services.
+
+What you'll do
+- Build and ship product features in React, Next.js and TypeScript
+- Design REST APIs and GraphQL endpoints in Node.js
+- Own services running on AWS with Docker and Kubernetes (k8s)
+- Improve CI/CD and observability; write unit tests and integration tests
+- Mentor junior engineers and work with product and design as a cross-functional team
+
+What we look for
+- 5+ years of software engineering experience
+- Strong JavaScript/TypeScript and React skills
+- Experience with PostgreSQL and Redis; Kafka is a plus
+- Experience with system design and distributed systems
+- Clear communication; you go above and beyond for users

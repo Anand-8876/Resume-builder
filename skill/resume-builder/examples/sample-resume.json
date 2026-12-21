@@ -1,0 +1,104 @@
+{
+  "basics": {
+    "name": "John Doe",
+    "title": "Full-Stack Software Engineer",
+    "email": "john.doe@example.com",
+    "phone": "+91 00000 00000",
+    "location": "Bengaluru, India",
+    "linkedin": "linkedin.com/in/johndoe",
+    "github": "github.com/johndoe",
+    "website": "johndoe.example.com",
+    "photo": ""
+  },
+  "summary": "Full-stack engineer with 4 years building React and Node.js products used by over 200,000 people. Cut API latency by 60% at a fintech startup and led a 4-person team that shipped a merchant dashboard in 10 weeks. Looking to own product features end to end at a growth-stage company.",
+  "experience": [
+    {
+      "position": "Software Engineer II",
+      "company": "Acme Payments",
+      "location": "Bengaluru",
+      "start": "2023-04",
+      "end": "",
+      "current": true,
+      "bullets": [
+        "Led a 4-person team that built the merchant analytics dashboard in React and TypeScript, shipped in 10 weeks and adopted by 3,000 merchants in the first quarter",
+        "Cut p95 API latency from 820 ms to 310 ms by adding Redis caching and rewriting 12 slow PostgreSQL queries",
+        "Designed an event pipeline on Kafka that processes 1.2 million payment events a day with no data loss",
+        "Set up GitHub Actions CI/CD with preview deploys, reducing release time from 2 days to 3 hours"
+      ]
+    },
+    {
+      "position": "Software Engineer",
+      "company": "Globex Retail",
+      "location": "Pune",
+      "start": "2021-07",
+      "end": "2023-03",
+      "bullets": [
+        "Built the order-tracking service in Node.js and Express, handling 40,000 orders a day across 18 cities",
+        "Moved 9 services to Docker on AWS ECS, lowering hosting costs by 28%",
+        "Wrote 350 Jest unit tests and raised coverage from 41% to 83%, which halved production bugs per release"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sample Project",
+      "link": "github.com/johndoe/sample-project",
+      "technologies": ["Next.js", "PostgreSQL", "Prisma", "Tailwind CSS"],
+      "bullets": [
+        "Built an open-source library manager for community reading rooms, now used by 14 libraries and starred 600 times on GitHub"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Example Institute of Technology",
+      "degree": "B.Tech",
+      "field": "Computer Science and Engineering",
+      "start": "2017-08",
+      "end": "2021-05",
+      "gpa": "8.7 / 10"
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["TypeScript", "JavaScript", "Python", "SQL"] },
+    { "category": "Frontend", "items": ["React", "Next.js", "Redux", "Tailwind CSS"] },
+    { "category": "Backend", "items": ["Node.js", "Express.js", "PostgreSQL", "Redis", "Kafka"] },
+    { "category": "Cloud & Tools", "items": ["AWS", "Docker", "GitHub Actions", "Jest", "Git"] }
+  ],
+  "certifications": [
+    { "name": "AWS Certified Developer – Associate", "issuer": "Amazon Web Services", "date": "2024-02" }
+  ],
+  "languages": [
+    { "language": "English", "level": "Fluent" },
+    { "language": "Hindi", "level": "Native" },
+    { "language": "Kannada", "level": "Conversational" }
+  ],
+  "coverPage": {
+    "tagline": "I build fast, reliable web products and the teams that ship them.",
+    "highlights": [
+      "4 years of full-stack engineering in fintech and e-commerce",
+      "Cut API latency by 60% for a platform serving 3,000 merchants",
+      "Led a 4-person team from design to launch in 10 weeks",
+      "Open-source maintainer: Sample Project, used by 14 libraries"
+    ]
+  },
+  "coverLetter": {
+    "recipient": "Jane Smith",
+    "recipientTitle": "Engineering Manager",
+    "company": "Example Corp",
+    "address": "Koramangala, Bengaluru",
+    "role": "Senior Full-Stack Engineer",
+    "date": "2026-12-21",
+    "body": [
+      "I am applying for the Senior Full-Stack Engineer role at Example Corp. Your team's work on making school payments simple for parents is the kind of product I want to build next, and my last four years have been spent on exactly this mix of React front ends and high-volume Node.js services.",
+      "At Acme Payments I lead a team of four that built our merchant analytics dashboard in ten weeks; 3,000 merchants used it in the first quarter. I also cut our p95 API latency from 820 ms to 310 ms with Redis caching and query rewrites, and designed the Kafka pipeline that now handles 1.2 million payment events a day.",
+      "Your posting mentions scaling the platform for the next school year and improving release speed. I set up CI/CD with preview deploys at Acme Payments, which took releases from two days to three hours, and I would bring the same focus on reliability and fast feedback to Example Corp.",
+      "I would welcome the chance to talk about how I can help your team. Thank you for your time and consideration."
+    ],
+    "closing": "Sincerely,"
+  },
+  "meta": {
+    "template": "modern",
+    "paper": "a4"
+  }
+}
