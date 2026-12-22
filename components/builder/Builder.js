@@ -185,7 +185,10 @@ export default function Builder() {
   useEffect(() => {
     const s = loadSaved()
     setDraft(s.draft)
-    setSettings(s.settings)
+    // /builder?template=elegant (from the home page's template cards) picks that template.
+    const wanted = new URLSearchParams(window.location.search).get('template')
+    const picked = TEMPLATES.some((t) => t.id === wanted) ? { ...s.settings, template: wanted } : s.settings
+    setSettings(picked)
     setJob(s.job)
     setIsSample(s.isSample)
     setReady(true)
